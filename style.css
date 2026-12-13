@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+nav {
+    background: #1f3c59;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.container.small {
+    max-width: 750px;
+}
+
+h1, h2 {
+    color: #1f3c59;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.card {
+    background: #eaf1f7;
+    padding: 20px;
+    min-width: 180px;
+    flex: 1;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #1f3c59;
+    color: white;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 15px;
+}
+
+button {
+    background: #1f3c59;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.message {
+    background: #e8f5e9;
+    border: 1px solid #9ccc9c;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
